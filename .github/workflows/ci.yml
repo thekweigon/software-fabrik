@@ -1,0 +1,24 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  quality-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+      - name: Abhängigkeiten
+        run: |
+          if [ -f pyproject.toml ]; then uv sync --all-extras; fi
+          if [ -f package.json ]; then npm ci; fi
+      - name: Qualitäts-Gate
+        run: scripts/check.sh
+      - name: Rückverfolgbarkeit
+        run: scripts/trace.sh
