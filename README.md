@@ -1,12 +1,20 @@
 # Software-Fabrik
 
+> **English:** This is the template `software-fabrik` from the book *Your AI Software Factory* by Klaus Weigand (chapter 7, checklist A5). Its files are in German, but you can still use it: create your project with “Use this template” and ask the team in your first message to speak English with you. The finished example from the book, the Material Compass, is documented in English: [README.en.md](https://github.com/thekweigon/werkstoffkompass/blob/main/README.en.md). This template is the version that goes with the book and is no longer developed.
+
 Vorlage für Projekte, die ein KI-Team aus Claude-Code-Agenten aus **User Stories, Features, NFRs und Qualitätszielen** umsetzt: planen, entwickeln, testen, dokumentieren, releasen.
+
+## Zum Buch
+
+Diese Vorlage gehört zum Buch „Deine KI Software Fabrik“ von Klaus Weigand. Sie ist die leere Fabrik, aus der du dein eigenes Projekt anlegst. Ein fertiges Beispiel, das daraus entstanden ist, findest du im Repository [Werkstoffkompass](https://github.com/thekweigon/werkstoffkompass) (abgeschlossen und archiviert).
+
+> **Stand zum Buch:** Diese Vorlage wird nicht weiterentwickelt. Du kannst sie weiter nutzen, kopieren und für dein Projekt anpassen.
 
 ## Schnellstart
 
 In vier Schritten zur eigenen Fabrik (ausführlich in Kapitel 7 des Buchs, Checkliste A5 in `docs/vorlagen/`):
 
-1. **Prüf, ob die Vorlage aktuell ist.** Nimm den neuesten Stand dieser Vorlage. Pflegst du eine eigene Kopie, übernimm dort zuerst neue Erfahrungen.
+1. **Prüf, ob die Vorlage aktuell ist.** Den aktuellen Stand findest du hier: Es ist der Stand zum Buch, neuere Fassungen folgen nicht. Pflegst du eine eigene Kopie, übernimm dort zuerst neue Erfahrungen.
 2. **Leg aus der Vorlage dein Projekt an.** Auf GitHub „Use this template“ → „Create a new repository“, kurzer Name, Sichtbarkeit **privat**. „Include all branches“ lässt du aus: Du brauchst nur den Hauptstand.
 3. **Starte eine Sitzung mit Claude Code** für dein neues Projekt (claude.ai/code oder die Claude-App). Erscheint das Projekt nicht in der Auswahl, gib es der Claude-App auf GitHub zusätzlich frei.
 4. **Stell dich dem Team vor:** wer du bist, Sprache, Anrede, deine Rolle als Product Owner, das Vorhaben in einem Satz. Danach: „Halte Sprache und Anrede in der CLAUDE.md fest.“
