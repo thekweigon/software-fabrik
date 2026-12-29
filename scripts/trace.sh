@@ -13,7 +13,7 @@ for f in docs/stories/US-*.md; do
   aks=$(grep -oE '\*\*AK-[0-9]+' "$f" | tr -d '*' | sort -u)
   missing=()
   for ak in $aks; do
-    if [ -z "$test_files" ] || ! grep -q "$id/$ak" $test_files 2>/dev/null; then missing+=("$ak"); fi
+    if [ -z "$test_files" ] || ! grep -qE "$id/$ak([^0-9]|\$)" $test_files 2>/dev/null; then missing+=("$ak"); fi
   done
   n=$(echo "$aks" | grep -c . || true)
   printf "%-8s %-10s %-6s %s\n" "$id" "$status" "$n" "${missing[*]:--}"

@@ -25,6 +25,9 @@ Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionier
 - `requirements-analyst`: Teilungsvorschlag für große Stories, Entscheidungen mit Datum in der Story.
 - Entwickler-Agenten: Worktree-Regeln.
 
+### Behoben
+- `scripts/trace.sh`: Ein Test für AK-10 zählt nicht mehr als Test für AK-1.
+
 ### Entfernt
 - Persönliche Hilfsskripte `bin/backup-developer`, `bin/restore-developer`, `bin/claude-local`, `bin/new-project`.
 - Playbook „Lokaler Betrieb“ (`docs/playbook/Playbook-Lokaler-Betrieb.docx`): beschrieb eine persönliche Einrichtung.
