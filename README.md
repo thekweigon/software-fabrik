@@ -1,6 +1,6 @@
 # Software-Fabrik
 
-> **English:** This is the template `software-fabrik` from the book *Your AI Software Factory* by Klaus Weigand (chapter 7, checklist A5). Its files are in German, but you can still use it: create your project with “Use this template” and ask the team in your first message to speak English with you. The finished example from the book, the Material Compass, is documented in English: [README.en.md](https://github.com/thekweigon/werkstoffkompass/blob/main/README.en.md). This template is the version that goes with the book and is no longer developed.
+> **English:** This is the German template `software-fabrik` from the book *Your AI Software Factory* by Klaus Weigand (chapter 7, checklist A5). **For the English edition, use [ai-software-factory](https://github.com/thekweigon/ai-software-factory).** The finished example from the book, the Material Compass, is documented in English: [README.en.md](https://github.com/thekweigon/werkstoffkompass/blob/main/README.en.md). Both templates are the versions that go with the book and are no longer developed.
 
 Vorlage für Projekte, die ein KI-Team aus Claude-Code-Agenten aus **User Stories, Features, NFRs und Qualitätszielen** umsetzt: planen, entwickeln, testen, dokumentieren, releasen.
 
